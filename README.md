@@ -46,7 +46,7 @@ The system consists of three main components:
 
 ## 📂 Dataset
 
-The project uses a malaria blood-cell image dataset containing two classes:
+The project uses a malaria blood-cell image dataset containing two classes Downloaded from Kaggle:
 
 | Class | Number of Images |
 |---|---:|
@@ -247,7 +247,7 @@ Malaria_Detection/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/kirfu786/Malaria_Detection_System.git
 ```
 
 Alternatively, download the project and open its folder in VS Code.
